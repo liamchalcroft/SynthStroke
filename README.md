@@ -3,12 +3,13 @@
 # SynthStroke
 ### Deep Learning Stroke Lesion Segmentation with Synthetic Data
 
-[![Paper](https://img.shields.io/badge/Paper-MELBA%202025-blue?style=for-the-badge&logo=arxiv)](http://dx.doi.org/10.59275/j.melba.2025-f3g6)
+[![DOI](https://img.shields.io/badge/MELBA%202025-10.59275%2Fj.melba.2025--f3g6-blue?style=for-the-badge)](https://doi.org/10.59275/j.melba.2025-f3g6)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Weights-yellow?style=for-the-badge&logo=huggingface)](https://huggingface.co/collections/liamchalcroft/synthstroke)
 [![SPM Toolbox](https://img.shields.io/badge/SPM-Toolbox-orange?style=for-the-badge&logo=github)](https://github.com/liamchalcroft/SynthStrokeSPM)
 [![Python](https://img.shields.io/badge/Python-3.10+-green?style=for-the-badge&logo=python)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)](LICENSE)
 
-*Python implementation of "[Synthetic Data for Robust Stroke Segmentation](http://dx.doi.org/10.59275/j.melba.2025-f3g6)" published in Machine Learning for Biomedical Imaging (MELBA) 2025.*
+*Python implementation of "[Synthetic Data for Robust Stroke Segmentation](https://doi.org/10.59275/j.melba.2025-f3g6)" published in Machine Learning for Biomedical Imaging (MELBA) 2025.*
 
 </div>
 
@@ -24,10 +25,10 @@ This repository contains the implementation of our MELBA 2025 paper on synthetic
 - Mixed precision training with configurable loss functions
 - Test-time augmentation (TTA) for improved inference accuracy
 - Hugging Face Hub integration with `PyTorchModelHubMixin`
-- 6 pre-trained models available for immediate use
+- 6 pre-trained models on the Hugging Face Hub (see [Pre-trained Models](#pre-trained-models))
 - Easy model loading and inference via `synthstroke_model.py`
 
-**Paper**: Chalcroft, L., Pappas, I., Price, C. J., & Ashburner, J. (2025). [Synthetic Data for Robust Stroke Segmentation](http://dx.doi.org/10.59275/j.melba.2025-f3g6). *Machine Learning for Biomedical Imaging*, 3, 317–346.
+**Paper**: Chalcroft, L., Pappas, I., Price, C. J., & Ashburner, J. (2025). [Synthetic Data for Robust Stroke Segmentation](https://doi.org/10.59275/j.melba.2025-f3g6). *Machine Learning for Biomedical Imaging*, 2025, 317–346.
 
 ---
 
@@ -145,7 +146,7 @@ python test.py \
 
 ### SPM Integration
 
-For MATLAB/SPM users, check out our **[SPM Toolbox](https://github.com/liamchalcroft/SynthStrokeSPM)** for seamless integration with SPM preprocessing pipelines.
+For MATLAB/SPM users, the **[SPM Toolbox](https://github.com/liamchalcroft/SynthStrokeSPM)** runs a pre-trained model from the SPM12 batch system.
 
 ---
 
@@ -155,7 +156,7 @@ The `synthstroke_model.py` file provides a complete Python interface for using o
 
 ### Key Features
 
-- **PyTorchModelHubMixin Integration**: Seamless loading from Hugging Face Hub
+- **PyTorchModelHubMixin Integration**: Load any released model from the Hugging Face Hub with `from_pretrained`
 - **Secure Model Storage**: Uses safetensors format for enhanced security (no pickle warnings)
 - **Multiple Model Variants**: Support for all 6 model types (baseline, synth, synth_pseudo, synth_plus, qatlas, qsynth)
 - **Test-Time Augmentation**: Built-in flip-based TTA for improved accuracy
@@ -276,18 +277,16 @@ If you use SynthStroke in your research, please cite:
 
 ```bibtex
 @article{Chalcroft2025,
-  title = {Synthetic Data for Robust Stroke Segmentation},
-  volume = {3},
-  ISSN = {2766-905X},
-  url = {http://dx.doi.org/10.59275/j.melba.2025-f3g6},
-  DOI = {10.59275/j.melba.2025-f3g6},
-  number = {August 2025},
-  journal = {Machine Learning for Biomedical Imaging},
-  publisher = {Machine Learning for Biomedical Imaging},
-  author = {Chalcroft, Liam and Pappas, Ioannis and Price, Cathy J. and Ashburner, John},
-  year = {2025},
-  month = aug,
-  pages = {317–346}
+  title     = {Synthetic Data for Robust Stroke Segmentation},
+  author    = {Chalcroft, Liam and Pappas, Ioannis and Price, Cathy J. and Ashburner, John},
+  journal   = {Machine Learning for Biomedical Imaging},
+  volume    = {2025},
+  pages     = {317--346},
+  year      = {2025},
+  month     = aug,
+  issn      = {2766-905X},
+  doi       = {10.59275/j.melba.2025-f3g6},
+  url       = {https://melba-journal.org/2025:014}
 }
 ```
 

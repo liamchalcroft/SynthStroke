@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the MELBA 2025 article listed under preferred-citation."
+type: software
+title: "SynthStroke"
+abstract: "PyTorch training and inference code for stroke lesion segmentation with synthetic data, with pre-trained models on the Hugging Face Hub."
+authors:
+  - family-names: Chalcroft
+    given-names: Liam
+    orcid: "https://orcid.org/0000-0003-3363-6454"
+    affiliation: "University College London"
+repository-code: "https://github.com/liamchalcroft/SynthStroke"
+license: MIT
+keywords:
+  - stroke
+  - lesion segmentation
+  - synthetic data
+  - MRI
+  - deep learning
+preferred-citation:
+  type: article
+  title: "Synthetic Data for Robust Stroke Segmentation"
+  authors:
+    - family-names: Chalcroft
+      given-names: Liam
+      orcid: "https://orcid.org/0000-0003-3363-6454"
+      affiliation: "University College London"
+    - family-names: Pappas
+      given-names: Ioannis
+      orcid: "https://orcid.org/0000-0002-0168-7014"
+      affiliation: "University of Southern California"
+    - family-names: Price
+      given-names: Cathy J.
+      orcid: "https://orcid.org/0000-0001-7448-4835"
+      affiliation: "University College London"
+    - family-names: Ashburner
+      given-names: John
+      orcid: "https://orcid.org/0000-0001-7605-2518"
+      affiliation: "University College London"
+  journal: "Machine Learning for Biomedical Imaging"
+  volume: "2025"
+  start: "317"
+  end: "346"
+  year: 2025
+  month: 8
+  issn: "2766-905X"
+  doi: "10.59275/j.melba.2025-f3g6"
+  url: "https://melba-journal.org/2025:014"
